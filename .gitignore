@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project caches
+cache/
+downloads/
+.pytest_cache/
+.musicsp.lock
+.musicsp.pid
+pypilog.txt
+log.txt
+*.session
+*.session-journal
